@@ -28,7 +28,7 @@ Data Engineer specializing in Snowflake data warehousing, dbt transformations, a
 
 | Project / Playbook | Stack | Focus | Status |
 | :--- | :--- | :--- | :--- |
-| **[Data Engineering Playbooks & SQL Patterns](https://github.com/addi154/data-engineering-labs)** | Snowflake, ANSI SQL, Python, AWS | Production window patterns, CDC dedup, query tuning, edge-case testing | Active |
+| **[Data Engineering Playbooks & SQL Patterns]([https://github.com/addi154/data-engineering-labs](https://github.com/addi154/data-engineering))** | Snowflake, ANSI SQL, Python, AWS | Production window patterns, CDC dedup, query tuning, edge-case testing | Active |
 | **Self-Healing API-to-Snowflake Ingestion Engine** | Python, Pydantic, AWS S3, Snowflake, LLM | Automated ingestion + AI schema drift analyzer (`ALTER TABLE` proposals) | In Progress |
 | **Governed Medallion Warehouse & AI Semantic Layer** | Snowflake, dbt, GitHub Actions, DMFs | Incremental + SCD2 models, Zero-Copy Clone CI/CD, PII masking, Semantic Views | Planned |
 | **Hybrid Batch + Streaming Lakehouse Pipeline** | Kafka, PySpark, Iceberg, Airflow, LLM | Real-time windowed aggregations + AI root-cause incident triage | Planned |
