@@ -37,5 +37,5 @@ Data Engineer specializing in Snowflake data warehousing, dbt transformations, a
 ---
 
 ### Connect
-[![Email](https://img.shields.io/badge/Email-adityasingh.28g%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:adityasingh.03g@gmail.com)
+[![Email](https://img.shields.io/badge/Email-adityasingh.03g%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:adityasingh.03g@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
